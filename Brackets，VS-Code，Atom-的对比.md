@@ -21,11 +21,11 @@
 
 ### 插件（扩展）官方页面  
 
-  - Brackets：[registry.brackets.io][04]  插件托管站点(https://s3.amazonaws.com/extend.brackets)  
+  - Brackets：[registry.brackets.io][04]，非官方[brackets.dnbard.com][07]
   - VS Code： [marketplace.visualstudio.com/VSCode][05]
   - Atom：[atom.io/packages][06]
 
-**就官方扩展页面而言，VS Code 是最用心的，其次是 Atom，Brackets 似乎并不重视。**
+**就官方扩展页面而言，VS Code 是最用心的，其次是 Atom。Brackets 似乎并不重视，还好有个个体开发者自己搭了一个[扩展页面brackets.dnbard.com][07]，建议用这个。**
 
 
 
@@ -39,3 +39,4 @@
 [04]: https://registry.brackets.io/
 [05]: https://marketplace.visualstudio.com/VSCode
 [06]: https://atom.io/packages/
+[07]: http://brackets.dnbard.com/
